@@ -1,0 +1,7 @@
+Author: Inha Andriienko
+
+ich lerne git
+
+change in merge-test
+
+add new text
